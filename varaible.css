@@ -1,0 +1,62 @@
+  /* CSS VARIABLES & RESET */
+:root {
+  /* Dark Mode Colors (Default) */
+  --color-bg: hsl(222, 47%, 11%);
+  --color-bg-elevated: hsl(217, 33%, 17%);
+  --color-text: hsl(210, 40%, 98%);
+  --color-text-muted: hsl(215, 20%, 65%);
+  --color-primary: hsl(189, 94%, 43%);
+  --color-primary-dark: hsl(189, 94%, 35%);
+  --color-border: hsl(217, 33%, 24%);
+  --color-overlay: rgba(20, 25, 35, 0.95);
+  
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, hsl(189, 94%, 43%), hsl(199, 89%, 48%));
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.2);
+  --shadow-glow: 0 0 40px hsla(189, 94%, 43%, 0.15);
+  
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  --spacing-2xl: 4rem;
+  --spacing-3xl: 6rem;
+  
+  /* font family */
+  --font-body:  'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --font-heading: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  
+  /* Border Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  
+  /* Transitions */
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Light Mode Colors */
+[data-theme="light"] {
+  --color-bg: hsl(0, 0%, 98%);
+  --color-bg-elevated: hsl(0, 0%, 100%);
+  --color-text: hsl(222, 47%, 11%);
+  --color-text-muted: hsl(215, 15%, 45%);
+  --color-primary: hsl(189, 94%, 43%);
+  --color-primary-dark: hsl(189, 94%, 35%);
+  --color-border: hsl(215, 20%, 85%);
+  --color-overlay: rgba(255, 255, 255, 0.95); 
+  
+  
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.1);
+  --shadow-glow: 0 0 40px hsla(189, 94%, 43%, 0.12); 
+
+}
